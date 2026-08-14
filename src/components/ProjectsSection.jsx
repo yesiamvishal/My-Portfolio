@@ -7,8 +7,8 @@ const projects = [
     description: "Point it at a target. Watch it find the holes. Crawls, tests forms for SQLi & XSS, checks headers and redirects, scans ports and grabs banners - all live, all at once.",
     image: "/projects/project11.png",
     tags: ["Python", "SQL Injection", "XSS"],
-    demoUrl: "https://github.com/yesiamvishal",
-    githubUrl: "https://github.com/yesiamvishal",
+    demoUrl: "https://github.com/yesiamvishal/CyberScan-Pro",
+    githubUrl: "https://github.com/yesiamvishal/CyberScan-Pro",
   },
   {
     id: 2,
